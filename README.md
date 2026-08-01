@@ -1,7 +1,6 @@
 ## Hi there 👋
 
-I am Bhavya Shah. I am a fourth-year computer science student at the University of Waterloo.
-I am currently looking for new-grad/full-time opportunities for 2026!
+I am Bhavya Shah. I am a computer science graduate from the University of Waterloo.
 
 I have previously interned at:
 - Snowflake: Software Engineer Intern
