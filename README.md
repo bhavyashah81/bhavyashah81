@@ -1,8 +1,8 @@
 ## Hey, I’m Bhavya 👋
 
-I’m a Computer Science graduate from the University of Waterloo, interested in backend engineering, distributed systems and AI.
+I’m a Computer Science graduate from the University of Waterloo.
 
-### Previous internships
+### Internships
 
 - ❄️ **Snowflake** — Software Engineer Intern
 - 🛒 **Rediron Technologies** — Software Engineer Intern
@@ -13,7 +13,7 @@ I’m a Computer Science graduate from the University of Waterloo, interested in
 
 ### Recent projects
 
-- [**TripSplit**](https://github.com/bhavyashah81/TripSplit) helps friends split trip expenses and settle up, even when everyone paid for different things.
-- [**PantryPal**](https://github.com/bhavyashah81/PantryPal) suggests meals based on what’s in your kitchen and which ingredients you should use first.
+- [**TripSplit**](https://github.com/bhavyashah81/TripSplit) — Plan a group trip, split expenses and see who owes what.
+- [**PantryPal**](https://github.com/bhavyashah81/PantryPal) — Find recipes using what’s in your kitchen and make a shopping list for the rest.
 
 [LinkedIn](https://www.linkedin.com/in/bhavyashah579/) · [Project portfolio](https://github.com/bhavyashah81/bhavyashah81/blob/main/PORTFOLIO.md)
