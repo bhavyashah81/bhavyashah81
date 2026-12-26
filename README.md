@@ -9,4 +9,4 @@ I’m a Computer Science graduate from the University of Waterloo and I have com
 - **Government of Canada** — Data Scientist Intern
 - **University of Waterloo** — Technology Analyst Intern
 
-Feel free to reach out on [LinkedIn](https://www.linkedin.com/in/bhavyashah579/)
+Feel free to reach out to me on [LinkedIn](https://www.linkedin.com/in/bhavyashah579/)!
