@@ -1,27 +1,12 @@
-## Hi there 👋
+## Hey, I’m Bhavya 👋
 
-I am Bhavya Shah and I am a computer science graduate from the University of Waterloo.
+I’m a Computer Science graduate from the University of Waterloo. I’m interested in backend engineering, distributed systems and AI.
 
-I have previously interned at:
-- Snowflake: Software Engineer Intern
-- Rediron Technologies: Software Engineer Intern
-- Northbridge Financial Corporation: Software Developer Intern
-- Legal Aid Ontario: Software Developer Intern
-- Government of Canada: Data Scientist Intern
-- University of Waterloo: Technology Analyst Intern
+I’ve completed six internships at **Snowflake**, Rediron Technologies, Northbridge Financial, Legal Aid Ontario, the Government of Canada and the University of Waterloo.
 
+### Recent projects
 
-<!--
-**bhavyashah81/bhavyashah81** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+- [**TripSplit**](https://github.com/bhavyashah81/TripSplit) helps friends split trip expenses and settle up, even when everyone paid for different things.
+- [**PantryPal**](https://github.com/bhavyashah81/PantryPal) suggests meals around what’s in your kitchen and what needs using up first.
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[LinkedIn](https://www.linkedin.com/in/bhavyashah579/) · [Project portfolio](https://github.com/bhavyashah81/bhavyashah81/blob/main/PORTFOLIO.md)
