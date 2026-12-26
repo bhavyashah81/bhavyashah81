@@ -12,7 +12,7 @@ One friend pays for the hotel, another covers dinner, and two people skip the gr
 
 I wanted each split to add back up to the exact bill. TripSplit works in whole cents and assigns the remainder in a predictable order. When two people edit the same shared trip, the server checks the version before saving so an older edit can’t silently overwrite a newer one.
 
-[Explore the code](https://github.com/bhavyashah81/TripSplit) · [See the simultaneous edit test](https://github.com/bhavyashah81/TripSplit/blob/main/tests/api.test.mjs)
+[**Try TripSplit**](https://bhavyashah81.github.io/TripSplit/) · [Explore the code](https://github.com/bhavyashah81/TripSplit) · [See the simultaneous edit test](https://github.com/bhavyashah81/TripSplit/blob/main/tests/api.test.mjs)
 
 ## PantryPal
 
@@ -24,7 +24,7 @@ PantryPal ranks meals by the ingredients you have, their quantities and how soon
 
 If two recipes need 340 g of tomatoes in total and there are 250 g in the fridge, the shopping list adds 90 g. Combining demand first keeps both recipes from counting the same tomatoes twice.
 
-[Explore the code](https://github.com/bhavyashah81/PantryPal) · [See how matching works](https://github.com/bhavyashah81/PantryPal/blob/main/public/core.js)
+[**Try PantryPal**](https://bhavyashah81.github.io/PantryPal/) · [Explore the code](https://github.com/bhavyashah81/PantryPal) · [See how matching works](https://github.com/bhavyashah81/PantryPal/blob/main/public/core.js)
 
 ## More projects
 
