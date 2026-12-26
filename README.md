@@ -1,6 +1,6 @@
 ## Hey, I’m Bhavya
 
-I’m a Computer Science graduate from the University of Waterloo. While earning my degree, I completed 6 internships across the public and private sectors.
+I’m a Computer Science graduate from the University of Waterloo and I have completed 6 internships!
 
 - **Snowflake** — Software Engineer Intern
 - **Rediron Technologies** — Software Engineer Intern
