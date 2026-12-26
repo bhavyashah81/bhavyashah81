@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-I am Bhavya Shah. I am a computer science graduate from the University of Waterloo.
+I am Bhavya Shah and I am a computer science graduate from the University of Waterloo.
 
 I have previously interned at:
 - Snowflake: Software Engineer Intern
