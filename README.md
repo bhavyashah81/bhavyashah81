@@ -1,15 +1,13 @@
-## Hey, I’m Bhavya 👋
+## Hey, I’m Bhavya
 
-I’m a Computer Science graduate from the University of Waterloo.
+I’m a Computer Science graduate from the University of Waterloo. I have completed 6 internships.
 
-### Internships
-
-- ❄️ **Snowflake** — Software Engineer Intern
-- 🛒 **Rediron Technologies** — Software Engineer Intern
-- 🛡️ **Northbridge Financial Corporation** — Software Developer Intern
-- ⚖️ **Legal Aid Ontario** — Software Developer Intern
-- 🍁 **Government of Canada** — Data Scientist Intern
-- 🎓 **University of Waterloo** — Technology Analyst Intern
+- **Snowflake** — Software Engineer Intern
+- **Rediron Technologies** — Software Engineer Intern
+- **Northbridge Financial Corporation** — Software Developer Intern
+- **Legal Aid Ontario** — Software Developer Intern
+- **Government of Canada** — Data Scientist Intern
+- **University of Waterloo** — Technology Analyst Intern
 
 ### Recent projects
 
